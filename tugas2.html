@@ -34,6 +34,8 @@
     </div>
   </div>
 </section>
+
+
 <!-- ================= BREADCRUMB ================= -->
 <nav class="container mt-4" aria-label="breadcrumb">
   <ol class="breadcrumb">
@@ -71,7 +73,7 @@
             <li>Menanamkan nilai karakter dan disiplin</li>
             <li>Mendorong inovasi dan kreativitas</li>
           </ul>
-        </div>
+       
       </div>
     </div>
   </div>
@@ -81,32 +83,78 @@
 <section class="container my-5">
   <h3 class="text-center mb-4">Jurusan</h3>
 
-  <div class="card-group">
-    <div class="card">
-      <img src="https://picsum.photos/400/200?1" class="card-img-top" alt="Jurusan RPL">
-      <div class="card-body">
-        <h5 class="card-title">RPL</h5>
-        <p class="card-text">Rekayasa Perangkat Lunak</p>
+  <div class="row g-4">
+    <!-- RPL -->
+    <div class="col-md-4">
+      <div class="card h-100">
+        <img src="https://picsum.photos/400/200?1" class="card-img-top" alt="Jurusan RPL">
+        <div class="card-body">
+          <h5 class="card-title">RPL</h5>
+          <p class="card-text">Rekayasa Perangkat Lunak & gim.fokus pada codingh,web,dan mobile apps</p>
+          <h6 class="card-title">siswa:115</h6>
+          <h6 class="card-title">lab:4 ruangan</h6>
+       
+        </div>
       </div>
     </div>
 
-    <div class="card">
-      <img src="https://picsum.photos/400/200?2" class="card-img-top" alt="Jurusan TKJ">
-      <div class="card-body">
-        <h5 class="card-title">TKJ</h5>
-        <p class="card-text">Teknik Komputer dan Jaringan</p>
+    <!-- TKJ -->
+    <div class="col-md-4">
+      <div class="card h-100">
+        <img src="https://picsum.photos/400/200?2" class="card-img-top" alt="Jurusan TKJ">
+        <div class="card-body">
+          <h5 class="card-title">TKJ</h5>
+          <p class="card-text">Teknik Komputer & komunikasi. ahli dalam infrastruktur server dan jaringan</p>
+          <h6 class="card-title">siswa:115</h6>
+          <h6 class="card-title">lab :3 ruangan</h6>
+        
+        </div>
       </div>
     </div>
 
-    <div class="card">
-      <img src="https://picsum.photos/400/200?3" class="card-img-top" alt="Jurusan DKV">
-      <div class="card-body">
-        <h5 class="card-title">DKV</h5>
-        <p class="card-text">Desain Komunikasi Visual</p>
+    <!-- DKV -->
+    <div class="col-md-4">
+      <div class="card h-100">
+        <img src="https://picsum.photos/400/200?3" class="card-img-top" alt="Jurusan DKV">
+        <div class="card-body">
+          <h5 class="card-title">Kuliner</h5>
+          <p class="card-text">seni kuliner & tata boga menciptakan tenaga profesional di bidang hospital dan restoran</p>
+          <h6 class="card-title">siswa:115</h6>
+          <h6 class="card-title">dapur:3 standar industri</h6>
+        </div>
       </div>
     </div>
+
+    <!-- AKL -->
+    <div class="col-md-6">
+      <div class="card h-100">
+        <img src="https://picsum.photos/400/200?4" class="card-img-top" alt="Jurusan AKL">
+        <div class="card-body">
+          <h5 class="card-title">Busana</h5>
+          <p class="card-text">Dsain dan proiduksi busana. fokus pada kreativitas fashion dan teknik menjahit modern</p>
+          <h6 class="card-title">siswa:90</h6>
+          <h6 class="card-title">studio:2 workshop</h6>
+        
+        </div>
+      </div>
+    </div>
+
+    <!-- OTKP -->
+    <div class="col-md-6">
+      <div class="card h-100">
+        <img src="https://picsum.photos/400/200?5" class="card-img-top" alt="Jurusan OTKP">
+        <div class="card-body">
+          <h5 class="card-title">Otomotif</h5>
+          <p class="card-text">teknik kendaran ringan. mempelajari, kelistrikan mobil, dan menejemen bengkel</p>
+          <h6 class="card-title">siswa:130</h6>
+          <h6 class="card-title">bengkel:1 unit proiduksi</h6>
+        
+      </div>
+    </div>
+
   </div>
 </section>
+
 
 <!-- ================= RESPONSIVE GRID ================= -->
 <section class="container my-5">
@@ -132,10 +180,11 @@
 <section id="tabel" class="container my-5">
   <h3 class="text-center mb-4">Tabel Data Siswa</h3>
 
-  <table class="table table-bordered table-striped table-hover text-center">
-    <thead class="table-dark">
+  <table class="table table-bordered table-striped table-hover align-middle">
+    <thead class="table-dark text-center">
       <tr>
         <th>No</th>
+        <th>Foto</th>
         <th>Nama</th>
         <th>Kelas</th>
         <th>Status</th>
@@ -143,35 +192,61 @@
       </tr>
     </thead>
     <tbody>
-      <tr>
+      <tr class="text-center">
         <td>1</td>
-        <td>Andi</td>
+        <td>
+          <img src="https://i.pravatar.cc/40?img=1" 
+               class="rounded-circle" 
+               width="40" height="40" 
+               alt="Andi">
+        </td>
+        <td class="text-start">Andi</td>
         <td>X RPL 1</td>
         <td><span class="badge bg-success">Aktif</span></td>
         <td>
+          <button type="button" class="btn btn-sm btn-warning me-1">Edit</button>
           <button type="button" class="btn btn-sm btn-danger">Hapus</button>
         </td>
       </tr>
-      <tr>
+
+      <tr class="text-center">
         <td>2</td>
-        <td>Budi</td>
+        <td>
+          <img src="https://i.pravatar.cc/40?img=2" 
+               class="rounded-circle" 
+               width="40" height="40" 
+               alt="Budi">
+        </td>
+        <td class="text-start">Budi</td>
         <td>X TKJ 2</td>
         <td><span class="badge bg-warning text-dark">Izin</span></td>
         <td>
+          <button type="button" class="btn btn-sm btn-warning me-1">Edit</button>
           <button type="button" class="btn btn-sm btn-danger">Hapus</button>
         </td>
       </tr>
-      <tr>
+
+      <tr class="text-center">
         <td>3</td>
-        <td>Siti</td>
+        <td>
+          <img src="https://i.pravatar.cc/40?img=3" 
+               class="rounded-circle" 
+               width="40" height="40" 
+               alt="Siti">
+        </td>
+        <td class="text-start">Siti</td>
         <td>X DKV 1</td>
         <td><span class="badge bg-danger">Tidak Hadir</span></td>
         <td>
+          <button type="button" class="btn btn-sm btn-warning me-1">Edit</button>
           <button type="button" class="btn btn-sm btn-danger">Hapus</button>
         </td>
       </tr>
     </tbody>
   </table>
+</section>
+
+
 
   <!-- PAGINATION -->
   <nav aria-label="Page navigation">
